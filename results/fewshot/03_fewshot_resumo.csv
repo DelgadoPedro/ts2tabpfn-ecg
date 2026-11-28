@@ -1,0 +1,105 @@
+grupo,features,modelo,k,AUC,AUPRC
+definido por medida,clin_12sl_nucleo,lgbm,5,0.818,0.396
+definido por medida,clin_12sl_nucleo,lgbm,10,0.8653,0.4308
+definido por medida,clin_12sl_nucleo,lgbm,20,0.8995,0.4785
+definido por medida,clin_12sl_nucleo,lgbm,50,0.9235,0.51
+definido por medida,clin_12sl_nucleo,logreg,5,0.8158,0.313
+definido por medida,clin_12sl_nucleo,logreg,10,0.8402,0.34
+definido por medida,clin_12sl_nucleo,logreg,20,0.867,0.3786
+definido por medida,clin_12sl_nucleo,logreg,50,0.8918,0.4082
+definido por medida,clin_12sl_nucleo,ridgecv,5,0.8136,0.2918
+definido por medida,clin_12sl_nucleo,ridgecv,10,0.8458,0.3325
+definido por medida,clin_12sl_nucleo,ridgecv,20,0.8697,0.3728
+definido por medida,clin_12sl_nucleo,ridgecv,50,0.8883,0.3955
+definido por medida,clin_12sl_nucleo,tabpfn-v2-e8,5,0.8347,0.3894
+definido por medida,clin_12sl_nucleo,tabpfn-v2-e8,10,0.8806,0.4465
+definido por medida,clin_12sl_nucleo,tabpfn-v2-e8,20,0.9151,0.4899
+definido por medida,clin_12sl_nucleo,tabpfn-v2-e8,50,0.9301,0.5208
+definido por medida,clin_ecgdeli_nucleo,lgbm,5,0.7589,0.3244
+definido por medida,clin_ecgdeli_nucleo,lgbm,10,0.8189,0.3632
+definido por medida,clin_ecgdeli_nucleo,lgbm,20,0.8588,0.3903
+definido por medida,clin_ecgdeli_nucleo,lgbm,50,0.8914,0.4261
+definido por medida,clin_ecgdeli_nucleo,logreg,5,0.7289,0.2491
+definido por medida,clin_ecgdeli_nucleo,logreg,10,0.7717,0.278
+definido por medida,clin_ecgdeli_nucleo,logreg,20,0.806,0.3007
+definido por medida,clin_ecgdeli_nucleo,logreg,50,0.8364,0.3184
+definido por medida,clin_ecgdeli_nucleo,ridgecv,5,0.7287,0.2459
+definido por medida,clin_ecgdeli_nucleo,ridgecv,10,0.7738,0.2731
+definido por medida,clin_ecgdeli_nucleo,ridgecv,20,0.8087,0.2932
+definido por medida,clin_ecgdeli_nucleo,ridgecv,50,0.8358,0.3134
+definido por medida,clin_ecgdeli_nucleo,tabpfn-v2-e8,5,0.7705,0.3376
+definido por medida,clin_ecgdeli_nucleo,tabpfn-v2-e8,10,0.8329,0.3779
+definido por medida,clin_ecgdeli_nucleo,tabpfn-v2-e8,20,0.8801,0.414
+definido por medida,clin_ecgdeli_nucleo,tabpfn-v2-e8,50,0.9037,0.4465
+definido por medida,mr,ridgecv,5,0.7268,0.3159
+definido por medida,mr,ridgecv,10,0.7809,0.3537
+definido por medida,mr,ridgecv,20,0.8289,0.3884
+definido por medida,mr,ridgecv,50,0.8733,0.4275
+definido por medida,mr_pca,lgbm,5,0.6599,0.2251
+definido por medida,mr_pca,lgbm,10,0.7265,0.2831
+definido por medida,mr_pca,lgbm,20,0.7723,0.3304
+definido por medida,mr_pca,lgbm,50,0.8408,0.3753
+definido por medida,mr_pca,logreg,5,0.708,0.2851
+definido por medida,mr_pca,logreg,10,0.7643,0.3229
+definido por medida,mr_pca,logreg,20,0.8088,0.3607
+definido por medida,mr_pca,logreg,50,0.8536,0.3926
+definido por medida,mr_pca,ridgecv,5,0.7116,0.2929
+definido por medida,mr_pca,ridgecv,10,0.7703,0.3335
+definido por medida,mr_pca,ridgecv,20,0.8211,0.3703
+definido por medida,mr_pca,ridgecv,50,0.8642,0.4066
+definido por medida,mr_pca,tabpfn-v2-e8,5,0.7116,0.294
+definido por medida,mr_pca,tabpfn-v2-e8,10,0.7757,0.3401
+definido por medida,mr_pca,tabpfn-v2-e8,20,0.83,0.3858
+definido por medida,mr_pca,tabpfn-v2-e8,50,0.8753,0.4229
+morfológico/complexo,clin_12sl_nucleo,lgbm,5,0.7981,0.2109
+morfológico/complexo,clin_12sl_nucleo,lgbm,10,0.8389,0.2464
+morfológico/complexo,clin_12sl_nucleo,lgbm,20,0.8645,0.2752
+morfológico/complexo,clin_12sl_nucleo,lgbm,50,0.8911,0.3151
+morfológico/complexo,clin_12sl_nucleo,logreg,5,0.7536,0.1899
+morfológico/complexo,clin_12sl_nucleo,logreg,10,0.7832,0.2095
+morfológico/complexo,clin_12sl_nucleo,logreg,20,0.8148,0.2289
+morfológico/complexo,clin_12sl_nucleo,logreg,50,0.8482,0.2526
+morfológico/complexo,clin_12sl_nucleo,ridgecv,5,0.777,0.1967
+morfológico/complexo,clin_12sl_nucleo,ridgecv,10,0.8071,0.2161
+morfológico/complexo,clin_12sl_nucleo,ridgecv,20,0.8332,0.2343
+morfológico/complexo,clin_12sl_nucleo,ridgecv,50,0.8591,0.2527
+morfológico/complexo,clin_12sl_nucleo,tabpfn-v2-e8,5,0.8222,0.2341
+morfológico/complexo,clin_12sl_nucleo,tabpfn-v2-e8,10,0.8515,0.2618
+morfológico/complexo,clin_12sl_nucleo,tabpfn-v2-e8,20,0.8785,0.2969
+morfológico/complexo,clin_12sl_nucleo,tabpfn-v2-e8,50,0.8984,0.336
+morfológico/complexo,clin_ecgdeli_nucleo,lgbm,5,0.7725,0.1772
+morfológico/complexo,clin_ecgdeli_nucleo,lgbm,10,0.8123,0.2132
+morfológico/complexo,clin_ecgdeli_nucleo,lgbm,20,0.8443,0.2505
+morfológico/complexo,clin_ecgdeli_nucleo,lgbm,50,0.8734,0.289
+morfológico/complexo,clin_ecgdeli_nucleo,logreg,5,0.7486,0.1637
+morfológico/complexo,clin_ecgdeli_nucleo,logreg,10,0.7815,0.1879
+morfológico/complexo,clin_ecgdeli_nucleo,logreg,20,0.8105,0.2105
+morfológico/complexo,clin_ecgdeli_nucleo,logreg,50,0.8384,0.2279
+morfológico/complexo,clin_ecgdeli_nucleo,ridgecv,5,0.761,0.1633
+morfológico/complexo,clin_ecgdeli_nucleo,ridgecv,10,0.7943,0.1874
+morfológico/complexo,clin_ecgdeli_nucleo,ridgecv,20,0.8213,0.2056
+morfológico/complexo,clin_ecgdeli_nucleo,ridgecv,50,0.8434,0.2233
+morfológico/complexo,clin_ecgdeli_nucleo,tabpfn-v2-e8,5,0.7938,0.1956
+morfológico/complexo,clin_ecgdeli_nucleo,tabpfn-v2-e8,10,0.8268,0.2361
+morfológico/complexo,clin_ecgdeli_nucleo,tabpfn-v2-e8,20,0.8579,0.2747
+morfológico/complexo,clin_ecgdeli_nucleo,tabpfn-v2-e8,50,0.8828,0.3099
+morfológico/complexo,mr,ridgecv,5,0.7338,0.1713
+morfológico/complexo,mr,ridgecv,10,0.7786,0.2056
+morfológico/complexo,mr,ridgecv,20,0.8173,0.239
+morfológico/complexo,mr,ridgecv,50,0.855,0.2694
+morfológico/complexo,mr_pca,lgbm,5,0.6868,0.1044
+morfológico/complexo,mr_pca,lgbm,10,0.7221,0.1392
+morfológico/complexo,mr_pca,lgbm,20,0.764,0.1724
+morfológico/complexo,mr_pca,lgbm,50,0.8275,0.2249
+morfológico/complexo,mr_pca,logreg,5,0.7025,0.1354
+morfológico/complexo,mr_pca,logreg,10,0.7447,0.165
+morfológico/complexo,mr_pca,logreg,20,0.7833,0.1969
+morfológico/complexo,mr_pca,logreg,50,0.8248,0.2264
+morfológico/complexo,mr_pca,ridgecv,5,0.7161,0.1469
+morfológico/complexo,mr_pca,ridgecv,10,0.7617,0.1814
+morfológico/complexo,mr_pca,ridgecv,20,0.8018,0.219
+morfológico/complexo,mr_pca,ridgecv,50,0.8395,0.2483
+morfológico/complexo,mr_pca,tabpfn-v2-e8,5,0.7286,0.1497
+morfológico/complexo,mr_pca,tabpfn-v2-e8,10,0.7756,0.1888
+morfológico/complexo,mr_pca,tabpfn-v2-e8,20,0.8152,0.227
+morfológico/complexo,mr_pca,tabpfn-v2-e8,50,0.8545,0.2626

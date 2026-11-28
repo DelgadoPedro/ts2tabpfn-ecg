@@ -1,0 +1,11 @@
+# torch com CUDA: pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.5
+tabpfn==10.2.0
+aeon==1.6.0
+lightgbm
+wfdb
+pandas
+pyarrow
+scipy
+scikit-learn
+matplotlib

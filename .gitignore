@@ -1,0 +1,29 @@
+# Dados (baixados da PhysioNet pelo próprio código)
+data/
+
+# Saídas locais e rodadas do Kaggle (as tabelas finais ficam em results/)
+resultados_*/
+reports/tables/
+*.parquet
+*.npy
+
+# Artefatos gerados
+kaggle/ecg_codigo.zip
+*.zip
+
+# Rascunho do artigo (mantido no Overleaf)
+reports/artigo/
+
+# Python / ambiente
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env

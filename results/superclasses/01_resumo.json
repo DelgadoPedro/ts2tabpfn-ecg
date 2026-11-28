@@ -1,0 +1,48 @@
+{
+ "download": "2026-11-22T22:23:31+00:00",
+ "n_ecg": 21799,
+ "n_pacientes": 18869,
+ "prevalencia": {
+  "teste (10)": {
+   "NORM": 0.4462,
+   "MI": 0.2549,
+   "STTC": 0.2414,
+   "CD": 0.2298,
+   "HYP": 0.1214
+  },
+  "treino (1-8)": {
+   "NORM": 0.4446,
+   "MI": 0.2563,
+   "STTC": 0.245,
+   "CD": 0.2287,
+   "HYP": 0.124
+  },
+  "val (9)": {
+   "NORM": 0.445,
+   "MI": 0.2516,
+   "STTC": 0.246,
+   "CD": 0.2307,
+   "HYP": 0.1249
+  }
+ },
+ "fontes_clinicas": {
+  "12sl": {
+   "colunas": 782,
+   "ecgs_cobertos": 1.0,
+   "faltantes_med_%": 0.0,
+   "colunas_>50%_faltante": 0
+  },
+  "unig": {
+   "colunas": 748,
+   "ecgs_cobertos": 0.9998,
+   "faltantes_med_%": 0.0,
+   "colunas_>50%_faltante": 36
+  },
+  "ecgdeli": {
+   "colunas": 531,
+   "ecgs_cobertos": 1.0,
+   "faltantes_med_%": 0.0,
+   "colunas_>50%_faltante": 0
+  }
+ }
+}

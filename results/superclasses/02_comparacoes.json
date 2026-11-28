@@ -1,0 +1,130 @@
+{
+ "clin_12sl_nucleo|tabpfn-v2.5-e8|1000  vs  clin_12sl_nucleo|lgbm|1000": {
+  "dif": 0.006752126681368494,
+  "ic95": [
+   0.003729315342484127,
+   0.009741115749954779
+  ],
+  "p_unilateral": 0.0
+ },
+ "mr_pca|tabpfn-v2.5-e8|1000  vs  mr_pca|lgbm|1000": {
+  "dif": 0.017992685116627653,
+  "ic95": [
+   0.013200634656432859,
+   0.02260677189552495
+  ],
+  "p_unilateral": 0.0
+ },
+ "clin_12sl_nucleo|tabpfn-v2.5-e8|1000  vs  mr_pca|tabpfn-v2.5-e8|1000": {
+  "dif": 0.040752178389172326,
+  "ic95": [
+   0.034329612884511675,
+   0.047724660930326346
+  ],
+  "p_unilateral": 0.0
+ },
+ "clin_12sl_nucleo|tabpfn-v2.5-e8|1000  vs  c22|tabpfn-v2.5-e8|1000": {
+  "dif": 0.06382396325686995,
+  "ic95": [
+   0.05563889509015679,
+   0.07271771970470381
+  ],
+  "p_unilateral": 0.0
+ },
+ "clin_12sl_nucleo+mr_pca|tabpfn-v2.5-e8|1000  vs  mr_pca|tabpfn-v2.5-e8|1000": {
+  "dif": 0.03585459761943214,
+  "ic95": [
+   0.03035014746916831,
+   0.04183541499744053
+  ],
+  "p_unilateral": 0.0
+ },
+ "clin_12sl_nucleo+mr_pca|tabpfn-v2.5-e8|1000  vs  clin_12sl_nucleo|tabpfn-v2.5-e8|1000": {
+  "dif": -0.004897580769740183,
+  "ic95": [
+   -0.007702456708207248,
+   -0.002081088658675382
+  ],
+  "p_unilateral": 1.0
+ },
+ "clin_ecgdeli_nucleo|tabpfn-v2.5-e8|1000  vs  clin_12sl_nucleo|tabpfn-v2.5-e8|1000": {
+  "dif": -0.015554951158622817,
+  "ic95": [
+   -0.020997623766443575,
+   -0.010312433887136095
+  ],
+  "p_unilateral": 1.0
+ },
+ "clin_12sl_nucleo+mr_pca|tabpfn-v2.5-e8|2000  vs  clin_12sl_nucleo+mr_pca|lgbm|all": {
+  "dif": -0.011578635034599305,
+  "ic95": [
+   -0.015076553881634706,
+   -0.008089740039366194
+  ],
+  "p_unilateral": 1.0
+ },
+ "clin_12sl_nucleo+mr_pca|tabpfn-v2.5-e8|2000  vs  clin_12sl+mr|lgbm|all": {
+  "dif": -0.013606161470592055,
+  "ic95": [
+   -0.017169111890734542,
+   -0.009922188776047506
+  ],
+  "p_unilateral": 1.0
+ },
+ "clin_12sl+mr|lgbm|all  vs  mr|lgbm|all": {
+  "dif": 0.020306501609625,
+  "ic95": [
+   0.01636596281963788,
+   0.024444035068327142
+  ],
+  "p_unilateral": 0.0
+ },
+ "clin_12sl+mr|lgbm|all  vs  clin_12sl|lgbm|all": {
+  "dif": -0.0035788519910091555,
+  "ic95": [
+   -0.0064510428537999515,
+   -0.0007402005794110051
+  ],
+  "p_unilateral": 0.995
+ },
+ "clin_12sl_nucleo|tabpfn-v2.5-e8|all  vs  clin_12sl_nucleo|lgbm|all": {
+  "dif": 0.003778900515422097,
+  "ic95": [
+   0.0018511301759526033,
+   0.00585159085730147
+  ],
+  "p_unilateral": 0.0
+ },
+ "clin_12sl_nucleo|tabpfn-v2.5-e8|all  vs  clin_12sl_nucleo|tabpfn-v2.5-e8|2000": {
+  "dif": 0.011936364611511801,
+  "ic95": [
+   0.00921934456095105,
+   0.014672580323138779
+  ],
+  "p_unilateral": 0.0
+ },
+ "clin_12sl_nucleo|tabpfn-v2.5-e8|all  vs  mr_pca|tabpfn-v2.5-e8|all": {
+  "dif": 0.025429880489374102,
+  "ic95": [
+   0.02002347947247377,
+   0.030717010193003238
+  ],
+  "p_unilateral": 0.0
+ },
+ "clin_12sl|tabpfn-v2.5-e8|all  vs  clin_12sl|lgbm|all": {
+  "dif": 0.0016137095721325005,
+  "ic95": [
+   -0.00034496495338180163,
+   0.003534767987313891
+  ],
+  "p_unilateral": 0.055
+ },
+ "clin_12sl|tabpfn-v2.5-e8|all  vs  clin_12sl_nucleo|tabpfn-v2.5-e8|all": {
+  "dif": 0.004518717496946765,
+  "ic95": [
+   0.0021818725359506906,
+   0.006795814842520886
+  ],
+  "p_unilateral": 0.0
+ }
+}
