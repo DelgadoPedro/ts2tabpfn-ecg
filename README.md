@@ -1,4 +1,4 @@
-# Medidas clínicas no lugar de features genéricas: TS2TabPFN para ECG com poucos exemplos
+# Classificação few-shot de ECG com TS2TabPFN e medidas clínicas
 
 Trabalho prático da disciplina de Aprendizado de Máquina para Séries Temporais (ICMC-USP).
 
